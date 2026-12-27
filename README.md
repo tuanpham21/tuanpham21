@@ -1,38 +1,34 @@
 # Pham Anh Tuan
 
-I build tools for inspecting Windows performance and testing how software behaves when work is interrupted.
+I build native Windows tools in Rust and full-stack TypeScript applications focused on reliability and inspection.
 
-## Native Windows instruments
+## Native Windows tools
 
-Both run on Windows 11 x64 and use Rust, Win32 and Direct2D.
-
-### [Marey](https://github.com/tuanpham21/marey) · UI motion
+### [Marey](https://github.com/tuanpham21/marey) · UI motion · Rust, Win32, Direct2D
 
 Did the animation skip a frame, or did the recording miss it?
 Marey lays out captured frames and marks timing gaps separately from repeated frames.
 
 Try `F4`, then `3`. Step through the simulated hold with `→` to see when a one-tick flash survives a 30 fps recording.
 
-### [Milne](https://github.com/tuanpham21/milne) · System activity
+### [Milne](https://github.com/tuanpham21/milne) · System activity · Rust, Win32, Direct2D
 
 Press `Ctrl+Alt+Shift+L` when the machine hitches.
 Milne keeps the previous 30 seconds in memory so you can compare CPU use and handle counts before the mark.
 
 Try specimen `3`. A 100 ms pulse can fall between samples, so Milne reports the result as inconclusive.
 
-## Agent evaluation and web systems
+### [ModForge](https://github.com/tuanpham21/mod-forge) · Game mod manager · Rust, WebView2, Node.js
 
-### [Durable Agent Bench](https://github.com/tuanpham21/durable-agent-bench) · Python
+A local-first Windows 11 mod manager with a Rust/WebView2 shell and a zero-dependency Node.js backend bound strictly to `127.0.0.1`.
+Guards 10-DLL slot collisions and supports byte-verified one-click rollback.
 
-Which requirements survive a context reset? Which completion claims have evidence?
-Run `python -m durable_agent_bench --json` for a deterministic report. The examples use controlled cases, not live model scores.
+## Web systems and browser tools
 
 ### [Seat Reservation Platform](https://github.com/tuanpham21/seat-reservation-platform) · TypeScript, Next.js, PostgreSQL
 
 Two users can ask for the same seat. Only one can hold it at a time.
 Try the hold flow locally without Stripe credentials. Payment confirmation requires a verified test webhook, not a browser redirect.
-
-## Browser tools
 
 ### [Wishlist Dock](https://github.com/tuanpham21/Wishlist-Dock) · React
 
